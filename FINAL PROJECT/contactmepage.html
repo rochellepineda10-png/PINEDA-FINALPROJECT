@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="contact">
+  <div class="wrapper">
+
+    <header> 
+      <h1>🎀 Contact Me 🎀</h1>
+      <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="skillspage.html">Skills</a>
+        <a href="lessongallerypage.html">Lessons</a>
+        <a href="contactmepage.html">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <h2 class="email">📧 rochellepineda10@gmail.com</h2>
+
+      <div class="box">
+        <form id="contactForm">
+
+          <label><span class="heart">♥</span>Name</label>
+          <input type="text" id="name">
+
+          <label><span class="heart">♥</span>Email</label>
+          <input type="email" id="email">
+
+          <label><span class="heart">♥</span>Message</label>
+          <textarea id="message"></textarea>
+
+          <button type="submit">💌 Send Message</button>
+        </form>
+
+        <div id="notif" class="notif">
+          💗 Message Sent Successfully!
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      ©2026 Rochelle E. Pineda Portfolio
+    </footer>
+
+    <script>
+      document.getElementById("contactForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        var name = document.getElementById("name").value.trim();
+        var email = document.getElementById("email").value.trim();
+        var message = document.getElementById("message").value.trim();
+
+        if (name === "" || email === "" || message === "") {
+          alert("⚠️ Please fill out all fields before sending.");
+          return;
+        }
+
+        alert("💗 Thank you! Your message has been received.");
+        document.getElementById("contactForm").reset();
+      });
+    </script>
+
+  </div>
+</body>
+</html>
